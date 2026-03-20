@@ -1,0 +1,26 @@
+[project]
+name = "espn-keeper-export"
+version = "0.1.0"
+description = "Export ESPN fantasy baseball keepers and projection columns to CSV."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "beautifulsoup4>=4.12.3",
+  "playwright>=1.52.0",
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=8.3.5",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/espn_keeper_export"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

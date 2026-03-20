@@ -1,0 +1,1 @@
+module.exports=__NEXT_REGISTER_PAGE("/_error",function(){var e=webpackJsonp([578],{2000:function(e,r,o){e.exports=o(270)}},[2e3]);return{page:e.default}});
