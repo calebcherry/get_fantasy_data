@@ -1,27 +1,27 @@
 player_name,mlb_team,eligible_positions,roster_slot,keeper_dollar,player_type,h_per_ab,r,hr,tb,rbi,bb,sb,ops,pr15,pctrost,plus_minus,ip,h,er,k,qs,era,whip,k_per_9,svhd
-Drake Baldwin,ATL,C,C,$1,batter,129/471,59,20,212,88,50,0,.795,--,91.2,-0.1,,,,,,,,,
-Andrew Vaughn,MIL,1B,1B,$1,batter,132/517,69,20,221,79,42,0,.742,--,6.8,+0.3,,,,,,,,,
-Bryson Stott,PHI,2B,2B,$4,batter,134/523,67,12,199,63,53,26,.705,--,67.7,-0.4,,,,,,,,,
-Carlos Correa,HOU,"SS, 3B",3B,$1,batter,141/513,63,15,213,57,49,0,.754,--,17.7,+0.3,,,,,,,,,
-Trevor Story,BOS,SS,SS,$1,batter,138/545,75,21,229,81,32,25,.722,--,35.2,+0.1,,,,,,,,,
-Jordan Beck,COL,LF,LF,$1,batter,133/553,57,17,224,52,52,19,.713,--,3.2,+0.1,,,,,,,,,
-Pete Crow-Armstrong,CHC,CF,CF,$5,batter,142/586,88,26,267,88,31,35,.743,--,98.5,-0.1,,,,,,,,,
-Nick Castellanos,SD,RF,RF,$3,batter,84/329,41,12,141,46,20,2,.730,--,2.5,0,,,,,,,,,
-Brice Turang,MIL,2B,Bench,$4,batter,157/592,92,15,235,74,64,34,.734,--,95.1,+0.1,,,,,,,,,
-Masyn Winn,STL,SS,Bench,$2,batter,138/547,78,13,207,55,41,10,.688,--,7.4,+0.4,,,,,,,,,
-Gleyber Torres,DET,2B,Bench,$2,batter,139/537,78,17,214,67,79,4,.752,--,80.1,+0.1,,,,,,,,,
-Maikel Garcia,KC,3B,Bench,$1,batter,159/572,79,12,237,61,54,23,.752,--,91.9,+0.2,,,,,,,,,
-Wilmer Flores,FA,"DH, 1B",Bench,$1,batter,12/51,5,2,20,6,5,1,.708,--,0.1,0,,,,,,,,,
-Lars Nootbaar,STL,"LF, RF",Bench,$1,batter,114/476,65,14,182,50,65,4,.716,--,3.0,+0.2,,,,,,,,,
-Yusei Kikuchi,LAA,SP,SP,$2,pitcher,,,,,,60,,,--,16.3,+0.9,169.0,166,78,172,17,4.15,1.34,9.16,0
-Ranger Suarez,BOS,SP,SP,$1,pitcher,,,,,,47,,,--,86.0,-0.1,165.0,157,66,150,16,3.60,1.24,8.18,0
-Brady Singer,CIN,SP,SP,$5,pitcher,,,,,,56,,,--,11.6,+0.1,171.0,163,78,156,17,4.11,1.28,8.21,0
-Chris Bassitt,BAL,SP,SP,$3,pitcher,,,,,,52,,,--,9.3,+0.3,153.0,153,70,138,15,4.12,1.34,8.12,0
-Zack Littell,WSH,SP,SP,$3,pitcher,,,,,,24,,,--,2.5,0,121.0,124,54,91,12,4.02,1.22,6.77,0
-Kyle Finnegan,DET,RP,RP,$1,pitcher,,,,,,22,,,--,4.1,0,61.0,54,26,61,0,3.84,1.25,9.00,22
-Aroldis Chapman,BOS,RP,RP,$1,pitcher,,,,,,23,,,--,96.8,-0.1,59.0,38,19,86,0,2.90,1.03,13.12,37
-Emilio Pagan,CIN,RP,RP,$1,pitcher,,,,,,20,,,--,84.9,0,66.0,53,26,73,0,3.55,1.11,9.95,35
-Trevor Megill,MIL,RP,Bench,$4,pitcher,,,,,,18,,,--,81.3,-1.5,50.0,41,19,62,0,3.42,1.18,11.16,26
-MacKenzie Gore,TEX,SP,Bench,$1,pitcher,,,,,,69,,,--,83.8,-0.1,171.0,151,76,206,17,4.00,1.29,10.84,0
-Nathan Eovaldi,TEX,SP,Bench,$1,pitcher,,,,,,35,,,--,92.0,+0.1,150.0,125,54,145,18,3.24,1.07,8.70,0
-Jared Jones,PIT,SP,IL,$2,pitcher,,,,,,33,,,--,5.5,+0.1,108.0,96,47,118,11,3.92,1.19,9.83,0
+Drake Baldwin,ATL,C,C,$1 ,batter,129/471,59,20,212,88,50,0,0.795,--,91.2,-0.1,,,,,,,,,
+Andrew Vaughn,MIL,1B,1B,$1 ,batter,132/517,69,20,221,79,42,0,0.742,--,6.8,0.3,,,,,,,,,
+Bryson Stott,PHI,2B,2B,$4 ,batter,134/523,67,12,199,63,53,26,0.705,--,67.7,-0.4,,,,,,,,,
+Carlos Correa,HOU,"SS, 3B",3B,$1 ,batter,141/513,63,15,213,57,49,0,0.754,--,17.7,0.3,,,,,,,,,
+Trevor Story,BOS,SS,SS,$1 ,batter,138/545,75,21,229,81,32,25,0.722,--,35.2,0.1,,,,,,,,,
+Jordan Beck,COL,LF,LF,$1 ,batter,133/553,57,17,224,52,52,19,0.713,--,3.2,0.1,,,,,,,,,
+Pete Crow-Armstrong,CHC,CF,CF,$5 ,batter,142/586,88,26,267,88,31,35,0.743,--,98.5,-0.1,,,,,,,,,
+Nick Castellanos,SD,RF,RF,$3 ,batter,84/329,41,12,141,46,20,2,0.73,--,2.5,0,,,,,,,,,
+Brice Turang,MIL,2B,Bench,$4 ,batter,157/592,92,15,235,74,64,34,0.734,--,95.1,0.1,,,,,,,,,
+Masyn Winn,STL,SS,Bench,$2 ,batter,138/547,78,13,207,55,41,10,0.688,--,7.4,0.4,,,,,,,,,
+Gleyber Torres,DET,2B,Bench,$2 ,batter,139/537,78,17,214,67,79,4,0.752,--,80.1,0.1,,,,,,,,,
+Maikel Garcia,KC,3B,Bench,$1 ,batter,159/572,79,12,237,61,54,23,0.752,--,91.9,0.2,,,,,,,,,
+Wilmer Flores,FA,"DH, 1B",Bench,$1 ,batter,Dec-51,5,2,20,6,5,1,0.708,--,0.1,0,,,,,,,,,
+Lars Nootbaar,STL,"LF, RF",Bench,$1 ,batter,114/476,65,14,182,50,65,4,0.716,--,3,0.2,,,,,,,,,
+Yusei Kikuchi,LAA,SP,SP,$2 ,pitcher,,,,,,60,,,--,16.3,0.9,169,166,78,172,17,4.15,1.34,9.16,0
+Ranger Suarez,BOS,SP,SP,$1 ,pitcher,,,,,,47,,,--,86,-0.1,165,157,66,150,16,3.6,1.24,8.18,0
+Brady Singer,CIN,SP,SP,$5 ,pitcher,,,,,,56,,,--,11.6,0.1,171,163,78,156,17,4.11,1.28,8.21,0
+Chris Bassitt,BAL,SP,SP,$3 ,pitcher,,,,,,52,,,--,9.3,0.3,153,153,70,138,15,4.12,1.34,8.12,0
+Zack Littell,WSH,SP,SP,$3 ,pitcher,,,,,,24,,,--,2.5,0,121,124,54,91,12,4.02,1.22,6.77,0
+Kyle Finnegan,DET,RP,RP,$1 ,pitcher,,,,,,22,,,--,4.1,0,61,54,26,61,0,3.84,1.25,9,22
+Aroldis Chapman,BOS,RP,RP,$1 ,pitcher,,,,,,23,,,--,96.8,-0.1,59,38,19,86,0,2.9,1.03,13.12,37
+Emilio Pagan,CIN,RP,RP,$1 ,pitcher,,,,,,20,,,--,84.9,0,66,53,26,73,0,3.55,1.11,9.95,35
+Trevor Megill,MIL,RP,Bench,$4 ,pitcher,,,,,,18,,,--,81.3,-1.5,50,41,19,62,0,3.42,1.18,11.16,26
+MacKenzie Gore,TEX,SP,Bench,$1 ,pitcher,,,,,,69,,,--,83.8,-0.1,171,151,76,206,17,4,1.29,10.84,0
+Nathan Eovaldi,TEX,SP,Bench,$1 ,pitcher,,,,,,35,,,--,92,0.1,150,125,54,145,18,3.24,1.07,8.7,0
+Jared Jones,PIT,SP,IL,$2 ,pitcher,,,,,,33,,,--,5.5,0.1,108,96,47,118,11,3.92,1.19,9.83,0
